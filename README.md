@@ -1,6 +1,6 @@
 # Análise de Notas de uma Turma
 
-Projeto escrito em **linguagem C** (exercício da disciplina de Programação — AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Sistema em menu para gerenciar as notas de uma turma de até 10 alunos: cadastra as notas,
